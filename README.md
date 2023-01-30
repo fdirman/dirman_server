@@ -12,6 +12,7 @@
             <li>This function is used to initialize the default NVS partition (the one labeled as "nvs" in the partititon table).</li>
             </ul>
         </li>
+        <p></p>
         <li>
             <b>esp_netif_init</b><br>
             <ul>
@@ -21,6 +22,7 @@
             <li>This function initializes the underlying TCP/IP stack.</li>
             </ul>
         </li>
+        <p></p>
         <li>
             <b>esp_event_loop_create_default</b><br>
             <ul>
@@ -31,6 +33,37 @@
             <li>The handle for this loop is hidden from the user.</li>
             <li>The creation, deletion, handler registration/unregistration and posting of events is done through a variant of the APIs for user event loops.</li>
             </ul>
+        </li>
+        <li>
+            <b>initialise_mdns</b><br>
+            <ul>
+            <li><b>mdns_init:</b> Initialize mDNS on given interface.</li>
+            <li>The IP address of an IoT device may vary from time to time, so it’s impracticable to hard code the IP address in the webpage.<br>In this example, we use the mDNS to parse the domain name esp-home.local, so that we can alway get access to the web server by this URL no matter what the real IP address behind it.</li>
+            <li><b>mdns_hostname_set</b></li>
+            <li><b>mdns_instance_name_set</b></li>
+            <li>
+            <b>Service txt data</b> (mdns_text_item_t):<br>
+            {variable, value} array of strings, to define properties for your service
+            </li>
+            <li><b>mdns_service_add:</b><br>
+            instance name,<br>
+            service type (e.g. http),<br>
+            service protocol (e.g. tcp),<br>
+            service port (e.g. 80),<br>
+            string array of txt data (defined above),<br>
+            nr. of items in txt data
+            </li>
+            </ul>
+        </li>
+        <li>
+            <b>netbiosns_init</b><br>
+            NetBIOS name server responds to name queries for a configurable name.<br>
+            This function initalizes the netbios responder.
+        </li>
+        <li>
+            <b>netbiosns_set_name</b><br>
+            To set NetBIOS name of lwip device.<br>
+            lwIP = Lightweight IP Stack
         </li>
     </ul>
 </p>
