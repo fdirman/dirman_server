@@ -2,7 +2,22 @@
 
 ## ESP-IDF
 
-### app_main() consists of these steps:
+### <ins>Establishing Wi-Fi or Ethernet Connection</ins>
+When developing real applications, this helper function example_coonect() needs to be replaced with full Wi-Fi / Ethernet connection handling code.<br>
+This code needs to handle timeouts, and gracefully handle various error conditions.<br>
+Such code:<br>
+<ul>
+<li>
+<b>Wi-Fi</b> (Station / softAP):<br>
+https://github.com/espressif/esp-idf/tree/master/examples/wifi/getting_started
+</li>
+<li>
+Ethernet:<br>
+https://github.com/espressif/esp-idf/tree/master/examples/ethernet/basic
+</li>
+</ul>
+
+### <ins>app_main() consists of these steps:</ins>
 <p>
     <ul>
         <li>
