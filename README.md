@@ -17,6 +17,12 @@ https://github.com/espressif/esp-idf/tree/master/examples/ethernet/basic
 </li>
 </ul>
 
+### <ins>HTTP Websocket Server</ins>
+For now, we handle only one client.<br>
+For later:<br>
+How to handle multiple clients from the server:<br>
+https://github.com/espressif/esp-idf/tree/master/examples/protocols/https_server/wss_server
+
 ### <ins>app_main() consists of these steps:</ins>
 <p>
     <ul>
