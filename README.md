@@ -12,7 +12,7 @@ Such code:<br>
 https://github.com/espressif/esp-idf/tree/master/examples/wifi/getting_started
 </li>
 <li>
-Ethernet:<br>
+<b>Ethernet:</b><br>
 https://github.com/espressif/esp-idf/tree/master/examples/ethernet/basic
 </li>
 </ul>
