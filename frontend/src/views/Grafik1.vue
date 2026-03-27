@@ -18,7 +18,7 @@
       ></v-app-bar-nav-icon>
     </template>
 
-    <v-app-bar-title>Sayfa 1</v-app-bar-title>
+    <v-app-bar-title>Page 1</v-app-bar-title>
 
     <template v-slot:append>
       <v-btn
@@ -50,7 +50,7 @@
   >
     <template v-slot:prepend>
       <v-select
-      placeholder="Kayıt seç"
+      placeholder="Choose a record"
       density="compact"
       class="mySelect"
       bg-color="indigo darken-4"
@@ -64,28 +64,28 @@
     
     <template v-slot:append>
       <v-btn prepend-icon="mdi-check" class="buttonSave" color="white" @click="dialog = true">
-        <b>Kaydet</b>
+        <b>SAVE</b>
       </v-btn>
         <v-dialog v-model="dialog" scrollable>
           <v-card location="center">
             <v-card-text>
-              Bu ayarları kayıt listesine ekle ve kaydet?
+              Add these settings to the record list and save?
             </v-card-text>
             <v-divider></v-divider>
             <v-card-actions>
               <v-row class="row1 justify-space-around align-center">
-                <v-btn color="blue" @click="saveAndPrint('Kaydedildi!')" variant="outlined">
-                  Hayır, listeye eklemeden kaydet
+                <v-btn color="blue" @click="saveAndPrint('Saved!')" variant="outlined">
+                  No, save without adding to the list.
                 </v-btn>
                 <v-btn color="blue" @click="dialogNewRecord=true" variant="outlined">
-                  Evet, yeni kayıt oluştur
+                  Yes, create new record.
                 </v-btn>
                 
                 <v-dialog v-model="dialogNewRecord" scrollable>
                   <v-card>
                     <v-card-text>
                       <v-text-field
-                        label="Kayıt ismi"
+                        label="Record name"
                         v-model="new_record_name"
                         @click="getNewRecordName()"
                         required
@@ -96,11 +96,11 @@
                       <v-btn
                         color="blue-darken-1"
                         variant="text"
-                        @click="dialogNewRecord=false">Kapat</v-btn>
+                        @click="dialogNewRecord=false">Close</v-btn>
                       <v-btn
                         color="blue-darken-1"
                         variant="text"
-                        @click="createNewRecord('Yeni kayıt oluşturuldu!')">Kaydet</v-btn>
+                        @click="createNewRecord('A new record has been created!')">Save</v-btn>
                     </v-card-actions>
                   </v-card>
                 </v-dialog>
@@ -110,26 +110,26 @@
           </v-card>
         </v-dialog>
       <v-btn
-        prepend-icon="mdi-delete" class="buttonDelete" color="white" @click="dialogDelete = true"> <b>Kayıt Sil</b>
+        prepend-icon="mdi-delete" class="buttonDelete" color="white" @click="dialogDelete = true"> <b>Delete Record</b>
       </v-btn>
       <v-dialog v-model="dialogDelete" scrollable>
         <v-card location="center">
           <v-card-text>
             <div v-if="this.current_record">
-              <b>{{ this.current_record }}</b> listeden silinsin mi?
+              Remove <b>{{ this.current_record }}</b> from the list?
             </div>
             <div v-else>
-              Önce kayıt seç!
+              First, select a record!
             </div>
           </v-card-text>
           <v-divider></v-divider>
           <v-card-actions>
             <v-row class="justify-space-around align-center">
-              <v-btn color="blue-darken-1" variant="outlined" @click="deleteRecording('Kayıt silindi!')">
-                Evet
+              <v-btn color="blue-darken-1" variant="outlined" @click="deleteRecording('Record deleted!')">
+                Yes
               </v-btn>
               <v-btn color="blue-darken-1" variant="outlined" @click="dialogDelete=false">
-                Hayır
+                No
               </v-btn>
             </v-row>
           </v-card-actions>
@@ -145,7 +145,7 @@
           v-model="this.temperatureStore.totalPeriod"
           :model-value="this.temperatureStore.totalPeriod"
           ref="periodNr"
-          label="Periyod Sayısı"       
+          label="Number of Periods"       
           type="number"
           variant="outlined"
           density="compact"
@@ -153,7 +153,7 @@
           min="1"
           max="24"
           step="1"
-          :rules="[v => v >= 1 && v <= 24 || 'Periyod sayısı en az 1, en fazla 24 olabilir.']"
+          :rules="[v => v >= 1 && v <= 24 || 'The number of periods can be a minimum of 1 and a maximum of 24.']"
           append-inner-icon="mdi-check"
           @click:appendInner="updateChart"
         ></v-text-field>
@@ -197,18 +197,18 @@ export default {
       dialog: false,
       dialogNewRecord: false,
       dialogDelete: false,
-      oldRecordings: ['Kayıt_04/01/2023', 'Kayıt_16/01/2023', 'Kayıt_17/01/2023'],
+      oldRecordings: ['Data_04/01/2023', 'Data_16/01/2023', 'Data_17/01/2023'],
       new_record_name: null,
       current_record: null,
       drawer: false,
       iconHide: false,
       items: [
         {
-          title: 'Sayfa 1',
+          title: 'Page 1',
           value: 'page1',
         },
         {
-          title: 'Sayfa 2',
+          title: 'Page 2',
           value: 'page2'
         }
       ],
@@ -251,7 +251,7 @@ export default {
     getNewRecordName() {
       const date = new Date();
       let month = date.getMonth() + 1;
-      let rec_name = `Kayıt_${date.getDate().toString().padStart(2, "0")}/${month.toString().padStart(2, "0")}/${date.getFullYear()}`;
+      let rec_name = `Data_${date.getDate().toString().padStart(2, "0")}/${month.toString().padStart(2, "0")}/${date.getFullYear()}`;
       if (this.oldRecordings.includes(rec_name)) {
         let len = this.oldRecordings.filter(rec => rec.startsWith(rec_name)).length;
         this.new_record_name = rec_name + `_(${len+1})`;

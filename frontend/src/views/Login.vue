@@ -1,9 +1,8 @@
 <template>
-  <h1>
-    Diğer bütün sayfalar 'Giriş' yaptıktan sonra açılacak / aktiv olacak.
-    <p>Giriş için 'Kullanıcı adı' ve 'şifre' gerekli.</p>
-    <p>Anasayfaya da ekleyebilirsin.</p>
-  </h1>
+    TO DO:
+    All other pages will open/become active after 'Logging in'.
+    <p>Username' and 'password' are required for login.</p>
+    <p>You can also put this component to the homepage.</p>
 
   <v-card
     class="mx-auto"

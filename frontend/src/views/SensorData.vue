@@ -4,7 +4,7 @@
     max-width="368"
     style="margin-top: 20px;"
   >
-    <v-card-item title="Sensör ölçümleri">
+    <v-card-item title="Sensor Measurements">
         <template v-slot:append>
             <v-icon icon="mdi-greenhouse" size="50"></v-icon>
         </template>

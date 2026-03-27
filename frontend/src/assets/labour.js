@@ -39,7 +39,7 @@ export const dataset1 = {
   backgroundColor: "black",
   yAxisID: "T",
   lineTension: 0.2,
-  label: "Sıcaklık",
+  label: "Temperature",
   line: true,
   borderColor: 'rgba(1,1,1,0.7)',
   pointHitRadius: 25
@@ -229,7 +229,7 @@ const config = {
           },
           title: {
             display: true,
-            text: "Sıcaklık ( °C )",
+            text: "Temperature ( °C )",
 
             font: {
               size: 20,

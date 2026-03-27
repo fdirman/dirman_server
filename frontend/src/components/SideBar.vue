@@ -23,7 +23,7 @@
         ></v-list-item>
         <v-list-item
           prepend-icon="mdi-login"
-          title="Giriş Yap"
+          title="Login"
           value="login"
           :to="'/login'"         
         ></v-list-item>
@@ -55,13 +55,13 @@ export default {
     return {
       drawer: true,
       items: [
-        { title: 'Anasayfa', icon: 'mdi-home', route: '/'},
-        { title: 'Sensör Değerleri', icon: 'mdi-water-thermometer', route: '/sensor'},
-        { title: 'Ayarlar', icon: 'mdi-cog', route: '/ayarlar'},
-        { title: 'Grafikler', icon: 'mdi-chart-bar', route: '/grafik'},
-        { title: 'Bağlı Cihazlar', icon: 'mdi-connection', route: '/cihazlar'},
-        { title: 'Kayıtlar', icon: 'mdi-sd', route: '/kayitlar'},
-        { title: 'Hakkında', icon: 'mdi-information', route: '/about'},
+        { title: 'Home', icon: 'mdi-home', route: '/'},
+        { title: 'Sensor Measurements', icon: 'mdi-water-thermometer', route: '/sensor'},
+        { title: 'Settings', icon: 'mdi-cog', route: '/ayarlar'},
+        { title: 'Graphics', icon: 'mdi-chart-bar', route: '/grafik'},
+        { title: 'Connected Devices', icon: 'mdi-connection', route: '/cihazlar'},
+        { title: 'Recordings', icon: 'mdi-sd', route: '/kayitlar'},
+        { title: 'About', icon: 'mdi-information', route: '/about'},
 
       ],
       rail: true,

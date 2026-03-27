@@ -39,7 +39,9 @@ export default {
 }
 </script> -->
 <template>
-  <div>Welcome</div>
+  <div class="container">
+    <p>Welcome!</p>
+  </div>
 </template>
 
 
@@ -49,5 +51,13 @@ export default {
 }
 </script>
 
-<style>
+<style scoped>
+.container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  font-size: 3rem;
+  font-weight: bold;
+}
 </style>

@@ -64,7 +64,7 @@ export default {
         ],
         datasets: [
           {
-            label: "Sıcaklık",
+            label: "Temperature",
             fill: true,
             pointBackgroundColor: function (context) {
               const index = context.dataIndex;
@@ -78,7 +78,7 @@ export default {
             pointRadius: 5,
           },
           {
-            label: "Nem",
+            label: "Humidity",
             backgroundColor: "#4169E1",
             yAxisID: "H",
             data: [40, 45, 43, 50, 55, 54, 50, 60],
@@ -181,7 +181,7 @@ export default {
             },
             title: {
               display: true,
-              text: "Sıcaklık ( °C )",
+              text: "Temperature ( °C )",
               color: "rgb(165, 9, 255)",
               font: {
                 size: 20,
@@ -205,7 +205,7 @@ export default {
             },
             title: {
               display: true,
-              text: "Nem ( % )",
+              text: "Humidity ( % )",
               color: "#4169E1",
               font: {
                 size: 20,
